@@ -10,7 +10,7 @@ Esse projeto faz parte de uma atividade avaliativa, e tem como objetivo o desenv
 - Davi de Souza Malta - RM560327
 - Guilherme de Oliveira Scremin - RM564788
 - Guilherme cruz alves - RM566861
-- Igor Gadote - RM567747
+- Pedro Sales Ferreira - RM566990
 
 
 ## Links
